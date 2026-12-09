@@ -1,0 +1,60 @@
+{
+  "name": "iso20022-camt053-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency namespace-agnostic parser for ISO 20022 CAMT.053 / CAMT.054 bank statement XML. Works with UBS, PostFinance, Rabobank, ING, Sparkasse, Deutsche Bank and any other SWIFT-compliant bank.",
+  "keywords": [
+    "iso20022",
+    "camt",
+    "camt053",
+    "camt054",
+    "bank-statement",
+    "swift",
+    "ubs",
+    "rabobank",
+    "sparkasse",
+    "postfinance",
+    "quickbooks",
+    "xero",
+    "accounting",
+    "parser",
+    "xml",
+    "financial"
+  ],
+  "license": "MIT",
+  "author": "CamtFlow <support@wangdadi.xyz>",
+  "homepage": "https://camt.wangdadi.xyz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wangxf0892/iso20022-camt053-parser.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wangxf0892/iso20022-camt053-parser/issues"
+  },
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/bundle.js",
+    "test": "node --experimental-strip-types test/sample.test.ts 2>nul || node test/runner.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
